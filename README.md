@@ -3,6 +3,7 @@
 <!-- TECH_STACK:START layout="inline" -->
 <p>
   <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=disnake"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/disnake.svg" alt="DISNAKE" vspace="4" hspace="3"></a>
 </p>
 <!-- TECH_STACK:END -->
 
