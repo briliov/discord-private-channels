@@ -1,9 +1,14 @@
 # Private voice channels
 
 <!-- TECH_STACK:START layout="inline" -->
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
-</p>
+<table>
+  <tr>
+    <td width="220"><b>Backend & Frameworks</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+</table>
 <!-- TECH_STACK:END -->
 
 
