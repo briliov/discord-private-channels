@@ -1,15 +1,8 @@
 # Private voice channels
 
-<!-- TECH_STACK:START -->
-<table>
-  <tr>
-    <td width="220"><b>Backend & Frameworks</b></td>
-    <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
-    </td>
-  </tr>
-</table>
+<!-- TECH_STACK:START layout="inline" -->
 <!-- TECH_STACK:END -->
+
 
 Private voice channels is a free, open-source, extensible bot for Discord servers, built on top of <a href="https://github.com/DisnakeDev/disnake">disnake.py</a>. This bot is generally self-hosted either on a dedicated server (like a Raspberry Pi) or general cloud hosting like AWS etc. You can think of this bot as privacy focused, as you are in total control of the code, so you can be sure that your information is secure.
 
